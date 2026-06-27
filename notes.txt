@@ -2,3 +2,29 @@ HTML
 Hypertext Markup Language
 
 hypertext- text that can link to a website 
+Markup Language - It is called a markup language because it uses tags to "mark up" content.
+
+Heading Element 
+<h1>        Contents             </h1>
+
+opening tag                   closing tag
+
+
+Tag	Element- the actual text inside angle brackets (< >).
+Element - Everything from the opening tag to the closing tag, including the content.
+
+<h1> </h1>  h1 is the largest
+up to 6 
+ 
+NOTE: Dont skip must go through h1 to h6 
+
+VOID ELEMENTS
+
+<hr/>   - horizontal rule - creates a horizontal line that separates sections of content
+<br /> - break element  - creates a line break and move text to the next line
+
+THE LIST ELEMENTS
+
+<ul></ul> - Unordered list - creates a bullet list 
+<li></li> - List items - need in between
+<ol></ol> - ordered list - creates an ordered number list (if need to be ordered)
